@@ -1,0 +1,16 @@
+{
+    "background.editorBackgrounds": [
+        "/home/diegono/Pictures/vsbg"
+    ],
+    "background.sidebarBackgrounds": [
+        "/home/diegono/Pictures/Piks"
+    ],
+    "background.backgroundOpacity": [
+        0.9,
+        0.9,
+        0.9,
+        0.9
+    ],
+    "background.autoInstall": true,
+    "background.API": true
+}
