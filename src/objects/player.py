@@ -12,6 +12,8 @@ class Player():
             return self.summon()
         elif action == 2:
             return self.atack(enemy)
+        elif action == 4:
+            None # Fusion logic to be implemented
         
     def summon(self):
         selected = self.hand[int(input("indice de carta en mano"))]  # Example: always selects the first card from deck2
