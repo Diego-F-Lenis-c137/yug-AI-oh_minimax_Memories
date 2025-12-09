@@ -4,10 +4,10 @@ Con la excusa de implementar el algoritmo minimax y fomentar el duelo de monstru
 
 | MIEMBRO | CODIGO | ROL | COMENTARIO |
 | ------- | ------ | --- | ---------- |
-| DILAN MAURICIO LEMOS LOPEZ | 2359### | que va hacer mano? | *lo q sea, xd* |
-| DIEGO FERNANDO LENIS DELGADO | 2359540 | UI, IA, BATALLAS | *yo queria que hubieran efectos >:(* |
-| JAIME ANDRES NOREñA ...... | 2359523 | que va hacer mano? | *lo q sea, xd* |
-
+| DILAN MAURICIO LEMOS | 2359416 | x | Odiamos a Lenis |
+| DIEGO FERNANDO LENIS | 2359540 | x | *yo queria que hubieran efectos >:(* |
+| JAIME ANDRES NOREñA | 2359523 | x | Odiamos a Lenis |
+| JUAN JOSÉ RESTREPO | 2359517 | x | Odiamos a Lenis |
 
 ## *Rule-set* 
 En primera instancia las reglas del YGOFM original: [link text](https://yugioh.fandom.com/es/wiki/Yu-Gi-Oh!_Forbidden_Memories)
