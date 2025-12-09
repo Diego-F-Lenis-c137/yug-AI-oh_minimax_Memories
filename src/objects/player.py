@@ -23,4 +23,31 @@ class Player():
         if self.summoned.__len__() > 0:
             selected = self.summoned[int(input("indice de atacante"))]  # Example: always selects the first card from deck2
             target = enemy.summoned[int(input("indice de objetivo"))]  # Example: always selects the first card from deck2
-            return (selected, target)
+            
+            if selected.atk > target.df: 
+                
+                target.destroy()
+                target.df -= selected.atk
+            
+            elif selected.atk < target.df:
+                selected.destroy()
+                selected.atk -= target.df
+
+            else:
+                return 0
+    def evalatack(self, enemy):
+        if self.summoned.__len__() > 0:
+            selected = self.summoned[int(input("indice de atacante"))]  # Example: always selects the first card from deck2
+            target = enemy.summoned[int(input("indice de objetivo"))]  # Example: always selects the first card from deck2
+          
+            if selected.atk > target.df: 
+                return selected.atk - target.df
+            elif selected.atk < target.df:
+                return -(target.df - selected.atk)
+            else:
+                return 0
+            
+
+            
+        
+    

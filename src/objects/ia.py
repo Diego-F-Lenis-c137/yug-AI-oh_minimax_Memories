@@ -7,10 +7,10 @@ class Ia():
 
     def evaluate(self):
 
-        damage_dealt = max(0, self.player.atk - self.enemy.df)
-        damage_received = max(0, self.enemy.atk - self.player.df)
+        golpe = max(0, self.player.atk - self.enemy.df)
+        recibido = max(0, self.enemy.atk - self.player.df)
         
-        score = damage_dealt - damage_received
+        score = golpe - recibido
         return score
 
 
